@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Barbie: Skipper and the Big Babysitting Adventure",
+    "year": 2023,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Barbie-%20Skipper%20and%20the%20Big%20Babysitting%20Adventure%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 253294169
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

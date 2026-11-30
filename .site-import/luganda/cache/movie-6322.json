@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Next Stop, Christmas",
+    "year": 2021,
+    "vj": "VJ Kevin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Next%20Stop%2C%20Christmas%20by%20Vj%20Kevin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 347716121,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

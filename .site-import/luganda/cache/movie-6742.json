@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Prey of the Jaguar",
+    "year": 1996,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Prey%20of%20the%20Jaguar%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 384727682,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

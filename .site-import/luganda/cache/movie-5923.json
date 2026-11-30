@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Season of the Witch",
+    "year": 2011,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Season%20of%20the%20Witch%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 360495696,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

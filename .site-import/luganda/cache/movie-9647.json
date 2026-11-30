@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mama",
+    "year": 2013,
+    "vj": "VJ Jingo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mama%20by%20Vj%20Jingo-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 410316872
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

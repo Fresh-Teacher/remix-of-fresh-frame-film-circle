@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dora and the Lost City of Gold",
+    "year": 2019,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dora%20and%20the%20lost%20city%20of%20gold%20-%20VJ%20Junior%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 348589306,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

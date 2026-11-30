@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Drivers Ed",
+    "year": 2025,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Drivers%20Ed%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 414010514,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

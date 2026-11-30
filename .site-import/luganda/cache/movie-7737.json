@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Luckiest Girl Alive",
+    "year": 2022,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Luckiest%20Girl%20Alive%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 465968995,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

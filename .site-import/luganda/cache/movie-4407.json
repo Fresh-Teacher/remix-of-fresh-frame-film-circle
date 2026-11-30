@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "2036 Apocalypse Earth",
+    "year": 2019,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/AE_%20Apocalypse%20Earth%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 294915752,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

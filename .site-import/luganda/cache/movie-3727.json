@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Faster",
+    "year": 2010,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Faster%20%282010%29%20-%20VJ%20Junior%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 335024851,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bongee Bear and the Kingdom of Rhythm",
+    "year": 2019,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bongee%20Bear%20and%20the%20Kingdom%20of%20Rhythm%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 301143840,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

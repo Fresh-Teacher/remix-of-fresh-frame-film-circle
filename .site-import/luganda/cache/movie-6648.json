@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fistful of Vengeance",
+    "year": 2022,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fistful%20of%20Vengeance%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 387891794,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

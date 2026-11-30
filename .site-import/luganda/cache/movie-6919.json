@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Sonic the Hedgehog 2",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Sonic%20the%20Hedgehog%202%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 490128793
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

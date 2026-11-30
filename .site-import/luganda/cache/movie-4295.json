@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Mongolian Connection",
+    "year": 2019,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Mongolian%20connection%20-%20VJ%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 330102767,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bobbleheads: The Movie",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bobbleheads%20-%20The%20Movie%20-%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 276646863,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

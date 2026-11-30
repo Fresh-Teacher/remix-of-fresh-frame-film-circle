@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fred 2: Night of the Living Fred",
+    "year": 2011,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fred%202-%20Night%20of%20the%20Living%20Fred%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 249858148,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

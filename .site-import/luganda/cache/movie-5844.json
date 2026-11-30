@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Take Back",
+    "year": 2021,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Take%20Back%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 365341155,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Delivery Man",
+    "year": 2013,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Delivery.Man.2013.Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 359738751,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "House of Deadly Lies",
+    "year": 2023,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/House%20of%20Deadly%20Lies%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 360478117
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

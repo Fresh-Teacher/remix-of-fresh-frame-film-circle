@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Windcatcher",
+    "year": 2024,
+    "vj": "VJ Martin K"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Windcatcher%20by%20Vj%20Martin%20K%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 311087177
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The New Mutants",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20New%20Mutants_VJ%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 308350674,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

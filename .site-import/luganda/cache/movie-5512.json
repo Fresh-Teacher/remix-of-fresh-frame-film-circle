@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Conjuring: The Devil Made Me Do It",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Conjuring-%20The%20Devil%20Made%20Me%20Do%20It%20-%20VJ%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 437528522,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

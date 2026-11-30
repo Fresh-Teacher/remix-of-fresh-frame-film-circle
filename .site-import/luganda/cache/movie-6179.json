@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Path to the Dream",
+    "year": 2018,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Path%20to%20the%20Dream%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 363877645,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

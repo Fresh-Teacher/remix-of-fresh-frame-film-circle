@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A Million Ways to Die in the West",
+    "year": 2014,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20Million%20Ways%20to%20Die%20in%20the%20West%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 287760970,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

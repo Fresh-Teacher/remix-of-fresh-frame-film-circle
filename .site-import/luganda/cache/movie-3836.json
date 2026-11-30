@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "We Are Legends",
+    "year": 2019,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/We%20are%20legends%20by%20Vj%20Emmy.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 361289534,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

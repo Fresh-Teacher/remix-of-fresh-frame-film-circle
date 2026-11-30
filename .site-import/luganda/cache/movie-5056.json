@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Without a Paddle",
+    "year": 2004,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Without%20A%20Paddle%20-%20VJ%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 333248550,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

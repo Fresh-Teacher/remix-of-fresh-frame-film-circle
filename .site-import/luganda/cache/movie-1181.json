@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "T-34",
+    "year": 2018,
+    "vj": "VJ Shaokan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/T-34%20-Luganda_www.mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

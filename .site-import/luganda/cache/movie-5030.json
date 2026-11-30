@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fast and Furious 6",
+    "year": 2013,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fast%20and%20Furious%206%20-%20VJ%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 429633909,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Spirit Untamed",
+    "year": 2021,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Spirit%20Untamed%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 344045218,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

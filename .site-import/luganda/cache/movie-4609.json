@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Wolf of Snow Hollow",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Wolf%20of%20Snow%20Hollow%20by%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 278498066,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

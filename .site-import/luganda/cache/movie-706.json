@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Old Man and the Gun",
+    "year": 2018,
+    "vj": "Luganda Translated"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Oldman%20and%20the%20gun%20-%20Luganda_x264-www.mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

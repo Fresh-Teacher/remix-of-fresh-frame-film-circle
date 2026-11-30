@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Please Dont Destroy: The Treasure of Foggy Mountain",
+    "year": 2023,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Please%20Dont%20Destroy-%20The%20Treasure%20of%20Foggy%20Mountain%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 375890817
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

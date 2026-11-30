@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Ghazi Attack",
+    "year": 2017,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Ghazi%20Attack%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 475128139,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mother/Android",
+    "year": 2021,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mother_Android%20by%20Vj%20Emmy-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 431387114,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

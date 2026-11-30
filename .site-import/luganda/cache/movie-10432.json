@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Super Bobrovs",
+    "year": 2016,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/SuperBobrovy%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 372317119,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

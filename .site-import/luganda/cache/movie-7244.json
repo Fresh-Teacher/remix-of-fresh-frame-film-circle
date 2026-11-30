@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "I Am Slave",
+    "year": 2010,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/I%20Am%20Slave%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 313514858
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

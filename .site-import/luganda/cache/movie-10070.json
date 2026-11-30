@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Assassin",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Assassin-%201932%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 368810017
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

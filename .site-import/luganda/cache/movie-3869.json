@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "After the Wedding",
+    "year": 2019,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/After%20The%20Wedding%20-%20VJ%20Junior%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 376852900,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Shang-Chi%20and%20the%20Legend%20of%20the%20Ten%20Rings%20by%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 509589337,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

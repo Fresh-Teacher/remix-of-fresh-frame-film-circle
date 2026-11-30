@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Black Water: Abyss",
+    "year": 2020,
+    "vj": "VJ Jingo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Black%20Water-%20Abyss%20by%20Vj%20Jingo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 399938507,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

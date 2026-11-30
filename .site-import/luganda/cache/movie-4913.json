@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Outside the Wire",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Outside%20the%20wire%20-%20VJ%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 369762619,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

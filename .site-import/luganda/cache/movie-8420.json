@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Priceless",
+    "year": 2006,
+    "vj": "VJ Jimmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Priceless%20by%20Vj%20Jimmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 409295371
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

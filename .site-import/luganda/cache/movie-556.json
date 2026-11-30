@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Backtrace",
+    "year": 2018,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Back%20Trace_Luganda_www.mobifliks.com_x264.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

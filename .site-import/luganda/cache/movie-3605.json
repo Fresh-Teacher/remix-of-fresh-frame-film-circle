@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Overcomer",
+    "year": 2019,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Overcomer.VJ%20Junior.mobifiliks.com.414mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 434221849,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

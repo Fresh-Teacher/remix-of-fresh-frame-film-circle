@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Shadow of Vengeance",
+    "year": 2024,
+    "vj": "VJ Jovan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Shadow%20of%20Vegeance%20by%20Vj%20Jovan%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 360162825
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

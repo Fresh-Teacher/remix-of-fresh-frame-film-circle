@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Call Her King",
+    "year": 2023,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Call%20Her%20King%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 395633043
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

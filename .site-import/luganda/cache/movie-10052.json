@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Kemba",
+    "year": 2024,
+    "vj": "VJ Kimuli"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Kemba%20by%20Vj%20Kimuli%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 441001465
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

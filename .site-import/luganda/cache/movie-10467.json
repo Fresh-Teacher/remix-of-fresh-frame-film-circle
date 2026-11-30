@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mercury Rising",
+    "year": 1998,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mercury%20Rising%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 457056967,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

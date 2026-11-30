@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Like a Boss",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Like%20a%20Boss%20-%20%20VJ%20Junior%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 286854828,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

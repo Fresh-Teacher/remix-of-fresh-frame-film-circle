@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A Series of Unfortunate Events",
+    "year": 2004,
+    "vj": "VJ Kriss Sweet"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20Series%20of%20Unfortunate%20Events%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 439409295
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

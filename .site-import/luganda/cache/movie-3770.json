@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Survive the Night",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Survive%20The%20Night%20-%20VJ%20Junior%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 305347749,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

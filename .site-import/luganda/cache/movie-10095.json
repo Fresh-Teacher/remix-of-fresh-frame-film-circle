@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Life with Luca",
+    "year": 2023,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Life%20With%20Luca%20by%20Vj%20Soul%20-%20Mobifliks.coml.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 334248324
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

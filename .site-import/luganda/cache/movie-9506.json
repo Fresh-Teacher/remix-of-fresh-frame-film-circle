@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "It Feeds",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/It%20Feeds%20by%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 408539361
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

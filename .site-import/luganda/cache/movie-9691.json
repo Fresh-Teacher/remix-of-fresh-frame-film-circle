@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "6 Hours Away",
+    "year": 2024,
+    "vj": "VJ Jovan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/6%20Hours%20Away%20by%20Vj%20Jovan%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 351210551
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

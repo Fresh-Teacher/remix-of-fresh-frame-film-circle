@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Kung Fu Traveler",
+    "year": 2017,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Kung%20Fu%20Traveler%20-%20VJ%20IceP%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 338037035,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

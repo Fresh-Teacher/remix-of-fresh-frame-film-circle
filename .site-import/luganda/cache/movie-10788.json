@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Kaththi 2",
+    "year": 2014,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Kaththi%202%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 324731634,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

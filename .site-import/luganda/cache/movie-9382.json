@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Men in Black II",
+    "year": 2002,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Men%20in%20Black%202%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 359986717
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

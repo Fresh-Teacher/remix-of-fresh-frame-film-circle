@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Seven Deadly Sins",
+    "year": 2014,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Seven%20Deadly%20Sins%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 216598405
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

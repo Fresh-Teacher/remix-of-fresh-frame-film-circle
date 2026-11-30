@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Tuck Jagadish",
+    "year": 2021,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Tuck%20Jagadish%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 318233988,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

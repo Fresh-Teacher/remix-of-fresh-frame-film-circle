@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Kim Possible",
+    "year": 2019,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Kim%20Possible%20-%20Ice%20P_Luganda.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

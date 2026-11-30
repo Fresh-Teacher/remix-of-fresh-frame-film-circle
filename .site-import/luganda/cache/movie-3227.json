@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Rogue Warfare: Death of a Nation",
+    "year": 2020,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Rogue%20Warefare_VJ%20ICE%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

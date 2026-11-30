@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Romantikku Kir",
+    "year": 2025,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Romantikku%20Kira%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 432248874,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

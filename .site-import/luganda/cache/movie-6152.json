@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog",
+    "year": 2021,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Straight%20Outta%20Nowhere-%20Scooby-Doo%21%20Meets%20Courage%20the%20Cowardly%20Dog%20by%20Vj%20Kevo.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 320563682,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

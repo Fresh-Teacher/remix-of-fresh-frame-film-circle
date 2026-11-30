@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Raya and the Last Dragon",
+    "year": 2021,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Raya%20And%20The%20Last%20Dragon%20-%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 399101893,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

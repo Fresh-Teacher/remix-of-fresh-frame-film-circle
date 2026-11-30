@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Sleepover",
+    "year": 2004,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Sleepover%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 363993316,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

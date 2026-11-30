@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Twin",
+    "year": 2022,
+    "vj": "VJ Isma K"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Twin%20by%20Vj%20Isma%20K%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 443916659
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

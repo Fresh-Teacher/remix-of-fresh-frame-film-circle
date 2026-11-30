@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Serpent",
+    "year": 2021,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Serpent%20-%20VJ%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 366483805,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

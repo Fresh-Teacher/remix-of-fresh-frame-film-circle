@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fractured",
+    "year": 2019,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fractured%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 411113725,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A Haunting in Venice",
+    "year": 2023,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20Haunting%20in%20Venice%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 418579402
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

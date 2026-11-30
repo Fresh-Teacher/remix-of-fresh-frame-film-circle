@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Boy Who Harnessed the Wind",
+    "year": 2019,
+    "vj": "VJ Mark"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20boy%20who%20harnessed%20the%20wind%20-%20VJ%20Mark_Luganda.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "An Empress and the Warriors",
+    "year": 2008,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/An%20Empress%20and%20the%20Warriors%20by%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 309818769,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Forbidden City",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Forbidden%20City%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 441542857
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

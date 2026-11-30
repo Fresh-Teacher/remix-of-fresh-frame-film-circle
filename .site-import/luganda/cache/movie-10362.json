@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Peaky Blinders The Immortal Man",
+    "year": 2026,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Peaky%20Blinders-%20The%20Immortal%20Man%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 459951888
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

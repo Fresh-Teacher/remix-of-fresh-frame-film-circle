@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Prince of Persia: The Sands of Time",
+    "year": 2010,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Prince%20of%20Persia%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 447563143
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

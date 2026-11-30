@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Maanikya 1",
+    "year": 2014,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Maanikya%201%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 321266933
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Earwig and the Witch",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Earwig%20And%20The%20Witch%20-%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 268147409,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

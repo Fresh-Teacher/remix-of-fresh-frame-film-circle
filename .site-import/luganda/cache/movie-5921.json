@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Retroactive",
+    "year": 1997,
+    "vj": "VJ Hd"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Retroactive%20by%20Vj%20Hd%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 371767540,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

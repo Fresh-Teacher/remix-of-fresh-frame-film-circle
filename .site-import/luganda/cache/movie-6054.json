@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mosquito State",
+    "year": 2020,
+    "vj": "VJ Kevin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mosquito%20State%20by%20Vj%20Kevin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 411878362,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "5lbs of Pressure",
+    "year": 2024,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/5lbs%20of%20Pressure%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 448705222
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

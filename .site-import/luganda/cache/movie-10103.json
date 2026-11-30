@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Crazy Famous",
+    "year": 2017,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Crazy%20Famous%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 316783218
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

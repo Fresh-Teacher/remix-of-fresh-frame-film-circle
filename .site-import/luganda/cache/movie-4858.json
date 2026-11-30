@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Uri: The Surgical Strike",
+    "year": 2018,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Uri.The.Surgical.Strike%20-%20VJ%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 419061758,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

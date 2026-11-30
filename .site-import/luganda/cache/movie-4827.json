@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Contagion",
+    "year": 2011,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Contagion.mobifliks.com.343mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 359886478,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

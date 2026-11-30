@@ -1,0 +1,75 @@
+{
+  "source": "https://github.com/kyengeraparentschoolmugongo/fresh-teacher-film-circle",
+  "capabilities": [
+    {
+      "capability": "TanStack Start application code and all content routes",
+      "source": "src/routes, src/components, src/lib, src/data, src/hooks, src/styles",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None; source files match and all routes pass the imported tests."
+    },
+    {
+      "capability": "Images, fonts, icons, audio, service worker, and installable app metadata",
+      "source": "public and src/assets",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None; all 620 unique assets recovered, with zero failed transfers or preview asset requests."
+    },
+    {
+      "capability": "TMDB movie catalog and media browsing",
+      "source": "src/lib/freshflix and src/routes/api/public/movie-data.ts",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "None; live catalog, search suggestions, and movie detail navigation passed."
+    },
+    {
+      "capability": "Public movie-data endpoint",
+      "source": "src/routes/api/public/movie-data.ts",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None; request allowlisting, origin checks, and server-side credential handling remain intact."
+    },
+    {
+      "capability": "Watchlist, theme, recent searches, installation state, and reader preferences",
+      "source": "Browser localStorage and sessionStorage",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "None; imported behavior tests pass and no server database is required."
+    },
+    {
+      "capability": "Standalone and GitHub Pages export tooling",
+      "source": "scripts and vite.github-pages.config.ts",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None; tooling, package scripts, and their tests are present."
+    },
+    {
+      "capability": "Database schema and records",
+      "source": "Inspection found no database or record export",
+      "outcome": "not_applicable",
+      "status": "not_present",
+      "next_action": "No database migration is required."
+    },
+    {
+      "capability": "User authentication and authorization",
+      "source": "Inspection found no authentication system",
+      "outcome": "not_applicable",
+      "status": "not_present",
+      "next_action": "No user migration is required."
+    },
+    {
+      "capability": "Secrets",
+      "source": "TMDB_API_KEY is read only inside the public movie-data handler",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "None; the user supplied the key through the secure secret form."
+    },
+    {
+      "capability": "Verification",
+      "source": "Source test suite and application routes",
+      "outcome": "verify",
+      "status": "verified",
+      "next_action": "None; build OK, 389 tests passed, 4 skipped, and phone/desktop library, document, catalog, search, and detail flows passed without page errors."
+    }
+  ]
+}

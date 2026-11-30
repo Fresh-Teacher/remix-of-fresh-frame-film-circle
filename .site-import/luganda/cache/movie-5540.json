@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Girl Who Believes in Miracles",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/THE%20GIRL%20WHO%20BELIEVES%20IN%20MIRACLES%20-%20VJ%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 387694725,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

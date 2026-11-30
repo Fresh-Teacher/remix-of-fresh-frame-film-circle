@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "You Will Die in 6 Hours",
+    "year": 2024,
+    "vj": "VJ J Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/You%20Will%20Die%20in%206%20Hours%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 373509515,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

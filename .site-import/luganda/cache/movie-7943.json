@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Green Ghost and the Masters of the Stone",
+    "year": 2021,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Green%20Ghost%20and%20the%20Masters%20of%20the%20Stone%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 325570820
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "La La Land",
+    "year": 2016,
+    "vj": "VJ Lance"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/La%20La%20Land-%20VJ%20Lance%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 520731854,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dora and the Search for Sol Dorado",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dora%20and%20the%20Search%20for%20Sol%20Dorado%20by%20Vj%20Emmy%20%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 390163903
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

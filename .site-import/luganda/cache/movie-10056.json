@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Hand That Rocks the Cradle",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Hand%20That%20Rocks%20the%20Cradle%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 426449030
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

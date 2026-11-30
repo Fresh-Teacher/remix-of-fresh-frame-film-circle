@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "House of the Rising Sun",
+    "year": 2011,
+    "vj": "VJ Kriss Sweet"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/House%20of%20the%20Rising%20Sun%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 355735504
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

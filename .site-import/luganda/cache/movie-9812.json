@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Madeas Destination Wedding",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Madeas%20Destination%20Wedding%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 420427776
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Space Chimps",
+    "year": 2008,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Space%20Chimps%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 328554544
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

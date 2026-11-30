@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dangerous Lies",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dangerous.lies.mobifliks.com.339mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 356116959,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

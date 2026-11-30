@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Life of the Party",
+    "year": 2018,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Life%20of%20the%20party_Luganda_264_www.mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

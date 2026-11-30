@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bad Genius",
+    "year": 2024,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bad%20Genius%20by%20Vj%20Ulio-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 399807135
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

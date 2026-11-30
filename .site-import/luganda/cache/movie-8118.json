@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Kisi Ka Bhai Kisi Ki Jaan",
+    "year": 2023,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Kisi%20Ka%20Bhai%20Kisi%20Ki%20Jaan%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 569123641
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

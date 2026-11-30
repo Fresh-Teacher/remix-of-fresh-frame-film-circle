@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Legend of the Silk Road-Han Yao",
+    "year": 2023,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Legend%20of%20the%20Silk%20Road-Han%20Yao%20by%20Vj%20Muba.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 357667286,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

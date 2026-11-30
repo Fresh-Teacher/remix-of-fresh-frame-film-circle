@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Timeless Love",
+    "year": 2019,
+    "vj": "VJ Lance"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Timeless%20Love%20by%20Vj%20Lance%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 350946491,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

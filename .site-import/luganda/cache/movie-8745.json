@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Winnie-the-Pooh: Blood and Honey 2",
+    "year": 2024,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Winnie-the-Pooh-%20Blood%20and%20Honey%202%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 378302432
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

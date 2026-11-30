@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Black Beach",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Black%20Beach%20-%20VJ%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 461910200,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

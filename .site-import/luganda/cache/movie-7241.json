@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Om - The Battle Within",
+    "year": 2022,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Om%20-%20The%20Battle%20Within%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 495950640
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

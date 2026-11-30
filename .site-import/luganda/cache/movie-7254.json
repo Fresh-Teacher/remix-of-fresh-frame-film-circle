@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dying of the Light",
+    "year": 2014,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dying%20of%20the%20Light%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 387391690
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Rally Road Racers",
+    "year": 2023,
+    "vj": "Luganda Translated"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Rally%20Road%20Racers%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 374035370
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

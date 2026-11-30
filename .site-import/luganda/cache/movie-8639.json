@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Point of no Return",
+    "year": 2018,
+    "vj": "VJ Tom"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Point%20of%20No%20Return%20by%20Vj%20Tom%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 446898880
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

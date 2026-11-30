@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Officer Black Belt",
+    "year": 2024,
+    "vj": "VJ Ivo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Officer%20Black%20Belt%20by%20Vj%20Ivo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 443735308
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Girls with Balls",
+    "year": 2018,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Girls%20With%20The%20Balls%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 308409314
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

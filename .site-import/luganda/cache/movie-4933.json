@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Croods: A New Age",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Croods%20-%20A%20New%20Age%20-%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 363327873,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

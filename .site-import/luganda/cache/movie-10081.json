@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Ash Lad: In Search of the Golden Castle",
+    "year": 2019,
+    "vj": "Luganda Translated"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Ash%20Lad-%20In%20Search%20of%20the%20Golden%20Castle%20by%20Vj%20Nelly%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 395232556
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

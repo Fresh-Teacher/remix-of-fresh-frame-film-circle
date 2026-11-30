@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Call of the Wild",
+    "year": 2020,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The.call.of.the.wild.VJ%20Junior.mobifiliks.com.348mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 365444379,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

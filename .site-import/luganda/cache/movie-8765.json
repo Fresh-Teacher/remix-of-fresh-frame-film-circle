@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Exorcism of Emily Rose",
+    "year": 2005,
+    "vj": "Luganda Translated"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Exorcism%20of%20Emily%20Rose%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 483597235
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

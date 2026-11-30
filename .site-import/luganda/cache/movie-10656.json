@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Last Stand of Ellen Cole",
+    "year": 2024,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Last%20Stand%20of%20Ellen%20Cole%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 396728298,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

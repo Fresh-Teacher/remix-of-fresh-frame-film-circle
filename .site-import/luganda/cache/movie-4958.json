@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Detective Dee: The Four Heavenly Kings",
+    "year": 2018,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Detective%20Dee%20-%20Solitary%20Skies%20Killer%20-%20VJ%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 346669742,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

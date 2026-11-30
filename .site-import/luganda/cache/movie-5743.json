@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fear of Rain",
+    "year": 2021,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fear%20Of%20Rain%20-%20VJ%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 455128395,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

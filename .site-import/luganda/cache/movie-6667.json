@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Ice Age Adventures of Buck Wild",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Ice%20Age%20Adventures%20of%20Buck%20Wild%20by%20Vj%20Kevo.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 320517695,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

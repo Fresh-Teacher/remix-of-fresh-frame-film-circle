@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Skin",
+    "year": 2018,
+    "vj": "VJ Aaron"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Skin%20by%20Vj%20Aaron%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 435778672,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

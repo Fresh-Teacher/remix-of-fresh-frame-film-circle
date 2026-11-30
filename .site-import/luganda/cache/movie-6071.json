@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bhuj: The Pride of India",
+    "year": 2021,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bhuj-%20The%20Pride%20of%20India%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 471318663,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

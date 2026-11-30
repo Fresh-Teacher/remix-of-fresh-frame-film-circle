@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bats Human Harvest",
+    "year": 2007,
+    "vj": "VJ Jingo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bats%20Human%20Harvest%20by%20Vj%20Jingo.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 296309674,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

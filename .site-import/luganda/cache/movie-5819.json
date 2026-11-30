@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "SNAKE EYES: G.I. Joe Origins",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Snake%20Eyes-%20G.I.%20Joe%20Origins%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 475625627,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

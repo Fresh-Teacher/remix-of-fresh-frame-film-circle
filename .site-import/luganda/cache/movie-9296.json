@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Bleed for Justice",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Bleed%20for%20Justice%20by%20Vj%20Junior-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 329271360
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Buddy Games",
+    "year": 2019,
+    "vj": "VJ Lance"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Buddy%20Games%20-%20VJ%20Lance%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 393303676,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

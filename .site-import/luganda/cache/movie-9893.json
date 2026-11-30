@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Blood Brothers: Bara Naga",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Blood%20Brothers-%20Bara%20Naga%20by%20Vj%20Ulio-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 528311544
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

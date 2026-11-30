@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mortal Kombat Legends: Battle of the Realms",
+    "year": 2021,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mortal%20Kombat%20Legends-%20Battle%20of%20the%20Realms%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 319055479,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

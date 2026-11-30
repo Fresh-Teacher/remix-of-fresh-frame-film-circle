@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Avatar: Fire and Ash",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Avatar-%20Fire%20and%20Ash%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 777364123
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

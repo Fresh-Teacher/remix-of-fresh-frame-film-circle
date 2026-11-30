@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The King is Invincible",
+    "year": 2019,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/THE%20KING%20IS%20INVINCIBLE%20-%20VJ%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 369935984,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

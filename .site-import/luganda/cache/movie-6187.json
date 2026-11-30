@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "To All the Boys Ive Loved Before",
+    "year": 2018,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/To%20All%20the%20Boys%20Ive%20Loved%20Before%202%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 418602326,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

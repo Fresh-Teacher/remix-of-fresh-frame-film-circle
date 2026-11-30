@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Rurouni Kenshin: Final Chapter Part I - The Final",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Rurouni%20Kenshin-%20Final%20Chapter%20-%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 503299304,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

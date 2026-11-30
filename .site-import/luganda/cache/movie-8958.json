@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "To Live through Death",
+    "year": 2024,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/To%20Live%20Through%20Death%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 362693443
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

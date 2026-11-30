@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Fearless Kungfu King",
+    "year": 2020,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Fearless%20Kungfu%20Kings%20-%20VJ%20IceP%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 304616135,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

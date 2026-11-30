@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Tom and Jerry The Magic Ring",
+    "year": 2001,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Tom%20and%20Jerry_%20The%20Magic%20Ring%20by%20Vj%20Kevo_Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 204411678,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

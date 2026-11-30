@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Hoopers",
+    "year": 2024,
+    "vj": "VJ Uncle T"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Hoopers%20by%20Vj%20Uncle%20T%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 395801328,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

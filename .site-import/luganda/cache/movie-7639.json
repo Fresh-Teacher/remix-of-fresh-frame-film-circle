@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Hangman",
+    "year": 2017,
+    "vj": "VJ Junor"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Hangman%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 389039027
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

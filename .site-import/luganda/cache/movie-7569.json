@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dangal",
+    "year": 2016,
+    "vj": "VJ Aaron"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dangal%20by%20Vj%20Aaron%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 656890384
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

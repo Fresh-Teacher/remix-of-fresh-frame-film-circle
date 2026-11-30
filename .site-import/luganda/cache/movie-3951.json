@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "War Machine",
+    "year": 2017,
+    "vj": "VJ Mark"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/War%20Machine%20-%20VJ%20Mark%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 419290349,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

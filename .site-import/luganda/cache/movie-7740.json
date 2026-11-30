@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Maybe I Do",
+    "year": 2023,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/May%20Be%20I%20Do%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 377245972
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

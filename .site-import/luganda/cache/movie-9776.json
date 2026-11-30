@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Ice Road: Vengeance",
+    "year": 2025,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Ice%20Road-%20Vengeance%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 459646767
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

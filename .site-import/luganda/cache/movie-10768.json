@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "year": 2026,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Star%20Wars-%20The%20Mandalorian%20and%20Grogu%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 544462887,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

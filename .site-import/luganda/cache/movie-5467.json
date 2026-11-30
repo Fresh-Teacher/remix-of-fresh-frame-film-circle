@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Plan B",
+    "year": 2021,
+    "vj": "VJ Kevin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/PLAN%20B%20-%20VJ%20Kevin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 444427481,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

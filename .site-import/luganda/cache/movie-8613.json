@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "40 Days and 40 Nights",
+    "year": 2002,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/40%20Days%20and%2040%20Nights%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 391227603
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Half a Loaf of Kung Fu",
+    "year": 1978,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Half%20a%20Loaf%20of%20Kung%20Fu%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 208404471,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

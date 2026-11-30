@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "I Know What You Did Last Summer 2",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/I%20Know%20What%20You%20Did%20Last%20Summer%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 454644392
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

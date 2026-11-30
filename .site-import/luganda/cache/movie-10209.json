@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Pets on a Train",
+    "year": 2025,
+    "vj": "VJ J Uncle T"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Pets%20on%20a%20Train%20by%20Vj%20Uncle%20T%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 356197415
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "It Follows",
+    "year": 2014,
+    "vj": "VJ Jingo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/It%20Follows%20by%20Vj%20Jingo.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 313166923,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

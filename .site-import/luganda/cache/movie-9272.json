@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Drug Hunter 2",
+    "year": 2024,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Drug%20Hunter%202%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 290503899
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "My Mothers Killer Boyfriend",
+    "year": 2019,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Narcissist%20-%20Luganda-VJ%20Emmy%20_mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

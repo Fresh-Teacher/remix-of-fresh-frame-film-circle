@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "While You Were Sleeping",
+    "year": 1995,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/While%20You%20Were%20Sleeping%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 424236760
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

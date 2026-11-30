@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Rise of the Teenage Mutant Ninja Turtles: The Movie",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Rise%20of%20the%20Teenage%20Mutant%20Ninja%20Turtles-%20The%20Movie%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 316767642
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

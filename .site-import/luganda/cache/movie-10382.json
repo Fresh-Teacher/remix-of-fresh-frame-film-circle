@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Pretty Crazy",
+    "year": 2025,
+    "vj": "VJ Ivo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Pretty%20Crazy%20by%20Vj%20Ivo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 448796684
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

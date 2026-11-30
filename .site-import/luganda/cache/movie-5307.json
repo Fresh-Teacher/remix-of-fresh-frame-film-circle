@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Tale of Wuxia",
+    "year": 2020,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Tale%20Of%20Wuxia%20-%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 413874618,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

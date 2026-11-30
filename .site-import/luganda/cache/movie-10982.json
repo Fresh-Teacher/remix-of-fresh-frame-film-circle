@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Good Luck, Have Fun, Dont Die",
+    "year": 2025,
+    "vj": "VJ Ice"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Good%20Luck%2C%20Have%20Fun%2C%20Dont%20Die%20by%20Vj%20Nelly%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 553963056,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

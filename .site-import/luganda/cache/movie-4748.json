@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Chick Fight",
+    "year": 2020,
+    "vj": "VJ Lance"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Chick.Fight.2020%20-%20VJ%20Lance%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 333211610,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

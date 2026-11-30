@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Attack of the Unknown",
+    "year": 2020,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Attack%20of%20the%20unknown%20-%20ICE.P_Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 362647601,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

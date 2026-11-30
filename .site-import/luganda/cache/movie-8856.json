@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Battle in Seattle",
+    "year": 2007,
+    "vj": "VJ Kriss Sweet"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Battle%20in%20Seattle%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 403266833
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

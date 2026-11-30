@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Beverly Hills Cop: Axel F",
+    "year": 2024,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Beverly%20Hills%20Cop-%20Axel%20F%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 451248820
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Last Son",
+    "year": 2021,
+    "vj": "VJ Kevin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Last%20Son%20by%20Vj%20Kevin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 387902839,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

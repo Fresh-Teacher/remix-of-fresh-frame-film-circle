@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Red Shoes and the Seven Dwarfs",
+    "year": 2019,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Red%20Shoes%20And%20The%20Seven%20Dwarfs%20-%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 181013205,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Master Z: The Ip Man Legacy",
+    "year": 2018,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Master%20Z-%20The%20IP%20Man%20Legacy%20-%20VJ%20Junior-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 458576191,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

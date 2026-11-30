@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A Little Bit of Heaven",
+    "year": 2011,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20Little%20Bit%20of%20Heaven%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 438693748
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

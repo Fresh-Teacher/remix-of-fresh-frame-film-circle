@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "My Penguin Friend",
+    "year": 2024,
+    "vj": "VJ Jovan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/My%20Penguin%20Friend%20by%20Vj%20Jovan%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 397209733
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

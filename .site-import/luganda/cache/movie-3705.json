@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Polar",
+    "year": 2019,
+    "vj": "VJ Shao Khan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Polar%20by%20Shao%20Khan%20-%20Mobifliks.com1.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 403849564,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

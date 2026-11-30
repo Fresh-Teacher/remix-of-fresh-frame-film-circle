@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Amateur",
+    "year": 2018,
+    "vj": "VJ Shao Khan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Amateur%20-%20VJ%20Shao%20Khan%20-%20Mobifliks.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 329427938,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

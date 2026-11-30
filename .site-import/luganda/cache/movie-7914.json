@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Luther: The Fallen Sun",
+    "year": 2023,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Luther-%20The%20Fallen%20Sun%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 525676283
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "As Far as My Feet Will Carry Me",
+    "year": 2001,
+    "vj": "VJ Kriss Sweet"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/As%20Far%20as%20My%20Feet%20Will%20Carry%20Me%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 364506672
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

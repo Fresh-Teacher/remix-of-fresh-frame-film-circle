@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Leprechaun Returns",
+    "year": 2018,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Leprechaun%20Returns%20-%20VJ%20Emmy%20-%20Luganda.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

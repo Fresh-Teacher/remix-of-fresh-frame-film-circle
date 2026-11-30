@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Night at the Museum: Kahmunrah Rises Again",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Night%20at%20the%20Museum-%20Kahmunrah%20Rises%20Again%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 316157837
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

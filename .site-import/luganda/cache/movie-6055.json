@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Country at Heart",
+    "year": 2020,
+    "vj": "VJ Lance"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Country%20at%20Heart%20by%20Vj%20Lance%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 341564976,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Non Negotiable",
+    "year": 2024,
+    "vj": "VJ Ice"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Non%20Negotiable%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 343439134
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

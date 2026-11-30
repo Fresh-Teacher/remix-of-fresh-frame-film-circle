@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Pils Adventures",
+    "year": 2021,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Pils%20Adventures%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 352975171
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

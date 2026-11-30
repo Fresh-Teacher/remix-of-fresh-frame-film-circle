@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Lesson Plan",
+    "year": 2022,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Lesson%20Plan%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 399597395
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

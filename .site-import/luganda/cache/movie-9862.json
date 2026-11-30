@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Extremely Wicked, Shockingly Evil and Vile",
+    "year": 2019,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Extremely%20Wicked%2C%20Shockingly%20Evil%20and%20Vile%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 433276802
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Swan Princess: A Fairytale Is Born",
+    "year": 2023,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Swan%20Princess-%20A%20Fairytale%20Is%20Born%20by%20Vj%20Kevo.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 352818561
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

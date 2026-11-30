@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Commitment",
+    "year": 2013,
+    "vj": "VJ Nelly"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Commitment%20by%20Vj%20Nelly%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 456078519,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

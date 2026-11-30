@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A Star Is Born",
+    "year": 2018,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20Star%20is%20Born%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 598114187
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

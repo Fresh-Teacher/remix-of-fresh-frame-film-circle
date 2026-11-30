@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Shadow Recruit",
+    "year": 2014,
+    "vj": "VJ Mark"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Shadow%20Recruit%20by%20Vj%20Mark%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 341545689,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

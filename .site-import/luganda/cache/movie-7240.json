@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Green Lantern: Beware My Power",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Green%20Lantern-%20Beware%20My%20Power%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 359970646
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

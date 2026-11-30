@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A New Breed of Criminal",
+    "year": 2023,
+    "vj": "VJ Muba"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20New%20Breed%20of%20Criminal%20by%20Vj%20Muba%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 356289754
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

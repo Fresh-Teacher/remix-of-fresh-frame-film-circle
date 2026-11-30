@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Tribal Get Out Alive",
+    "year": 2020,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Tribal%20Get%20out%20Alive%20-%20ICE.P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 294497707,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

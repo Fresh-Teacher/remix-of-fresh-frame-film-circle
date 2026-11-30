@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Harry and Meghan: Escaping the Palace",
+    "year": 2021,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Harry%20and%20Meghan-%20Escaping%20the%20Palace%20by%20Vj%20Junior.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 359934965,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

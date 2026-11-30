@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Poetic Justice",
+    "year": 1993,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Poetic%20Justice%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 446931697
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

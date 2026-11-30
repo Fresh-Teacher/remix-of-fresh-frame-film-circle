@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Assault on Wall Street",
+    "year": 2013,
+    "vj": "VJ Jovan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Assault%20on%20Wall%20Street%20by%20Vj%20Jovan%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 337351457,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

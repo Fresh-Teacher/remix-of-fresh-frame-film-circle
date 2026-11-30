@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "100 Girls",
+    "year": 2000,
+    "vj": "Luganda Translated"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/100%20Girls%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 389147470
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

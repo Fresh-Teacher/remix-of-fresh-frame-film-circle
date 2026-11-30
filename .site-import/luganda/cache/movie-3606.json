@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Brass Teapot",
+    "year": 2012,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Brass%20Tea%20Pot%20jr.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 500,
+    "mime": "text/html",
+    "size_bytes": 0
+  },
+  "status": "stream_unverified",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Pirates of the Caribbean: Dead Mans Chest",
+    "year": 2006,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Pirates%20of%20the%20Caribbean%202%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 560553841
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

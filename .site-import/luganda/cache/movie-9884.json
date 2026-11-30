@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Map That Leads to You",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Map%20That%20Leads%20To%20You%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 369738981
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

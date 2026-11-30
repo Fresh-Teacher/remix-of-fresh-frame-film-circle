@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dead in a Week Or Your Money Back",
+    "year": 2018,
+    "vj": "VJ Shao Khan"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dead%20in%20a%20Week%20by%20Vj%20Shao%20Khan.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 289532188,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Man from U.N.C.L.E.",
+    "year": 2015,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Man%20from%20U.N.C.L.E.%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 437848076
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

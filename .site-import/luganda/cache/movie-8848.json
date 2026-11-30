@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Air Force The Movie: Danger Close",
+    "year": 2022,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Air%20Force-%20The%20Movie%20-%20Danger%20Close%20by%20Vj%20Ice%20P%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 419652064
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

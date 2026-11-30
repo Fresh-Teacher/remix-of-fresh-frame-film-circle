@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Diary of a Wimpy Kid: Rodrick Rules",
+    "year": 2011,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Diary%20of%20a%20Wimpy%20Kid-%20Rodrick%20Rules%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 306379749
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "You, Me and Tuscany",
+    "year": 2026,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/You%2C%20Me%20and%20Tuscany%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 610093127,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

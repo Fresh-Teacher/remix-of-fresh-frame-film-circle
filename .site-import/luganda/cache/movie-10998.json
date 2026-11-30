@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Man and Witch: The Dance of a Thousand Steps",
+    "year": 2024,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Man%20and%20Witch-%20The%20Dance%20of%20a%20Thousand%20Steps%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 407024729,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

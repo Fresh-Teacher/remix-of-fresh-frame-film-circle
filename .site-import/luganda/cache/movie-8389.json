@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Richard the Stork and the Mystery of the Great Jewel",
+    "year": 2023,
+    "vj": "VJ Martin K"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Richard%20the%20Stork%20and%20the%20Mystery%20of%20the%20Great%20Jewel%20by%20Vj%20Martin%20K%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 341495810
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

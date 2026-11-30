@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Millionaires Express",
+    "year": 1986,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Millionaires%20Express%20by%20Vj%20Jingo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 393461185,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

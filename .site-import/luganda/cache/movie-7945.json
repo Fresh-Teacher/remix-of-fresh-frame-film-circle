@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Hui Buh und das Hexenschloss",
+    "year": 2022,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Hui%20Buh%20The%20Goofy%20Ghost%20by%20Vj%20Emmy%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 395052981
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

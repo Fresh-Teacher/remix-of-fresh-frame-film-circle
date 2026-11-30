@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Girl on the Train",
+    "year": 2016,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Girl%20on%20the%20Train%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 460041205
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

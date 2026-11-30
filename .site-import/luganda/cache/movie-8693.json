@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Killers of the Flower Moon 2",
+    "year": 2023,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Killers%20of%20The%20Flower%20Moon%202%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 419812408
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

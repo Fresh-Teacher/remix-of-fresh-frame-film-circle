@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "I Give It a Year",
+    "year": 2013,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/I.Give.It.A.Year.2013.Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 332435750,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Dungeons and Dragons: Honor Among Thieves",
+    "year": 2023,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Dungeons%20and%20Dragons-%20Honor%20Among%20Thieves%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 540082320
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

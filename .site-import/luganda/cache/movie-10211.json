@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Up and Away",
+    "year": 2018,
+    "vj": "VJ Uncle T"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Up%20and%20Away%20by%20Vj%20Uncle%20T%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 324626717
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Blues Big City Adventure",
+    "year": 2022,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Blues%20Big%20City%20Adventure%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 126751978
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

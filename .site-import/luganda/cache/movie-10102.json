@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Amazing Wiplala",
+    "year": 2014,
+    "vj": "VJ Soul"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Help%2C%20Ive%20Shrunk%20the%20Family%20by%20Vj%20Soul%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 409314512
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

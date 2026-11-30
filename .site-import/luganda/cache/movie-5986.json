@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Percy Jackson and the Olympians: The Lightning Thief",
+    "year": 2010,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Percy%20Jackson%20And%20The%20Lightning%20Thief%20-%20VJ%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 466562598,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

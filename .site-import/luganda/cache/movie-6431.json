@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Zog and the Flying Doctors",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Zog%20and%20the%20Flying%20Doctors%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 98671870,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

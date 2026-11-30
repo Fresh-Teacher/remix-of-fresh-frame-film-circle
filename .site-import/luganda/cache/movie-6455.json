@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "To All the Boys: Always and Forever",
+    "year": 2021,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/To%20All%20the%20Boys-%20Always%20and%20Forever%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 469922870,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

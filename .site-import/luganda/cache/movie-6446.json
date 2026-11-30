@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "American Refugee",
+    "year": 2021,
+    "vj": "VJ Kevin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/American%20Refugee%20by%20Vj%20Kevin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 388135810,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

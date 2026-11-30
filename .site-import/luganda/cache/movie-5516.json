@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Alpha and Omega",
+    "year": 2010,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Alpha%20And%20Omega%20-%20VJ%20Kevo-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 170620865,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

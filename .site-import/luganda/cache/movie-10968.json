@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Your Heart Will Be Broken",
+    "year": 2026,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Your%20Heart%20Will%20Be%20Broken%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 520573219,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

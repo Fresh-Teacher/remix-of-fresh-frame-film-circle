@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "A House on the Bayou",
+    "year": 2021,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/A%20House%20on%20the%20Bayou%20by%20Vj%20Emmy.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 356502760,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

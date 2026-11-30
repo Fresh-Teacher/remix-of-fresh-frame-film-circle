@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Diary of a Wimpy Kid",
+    "year": 2010,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Diary%20of%20a%20Wimpy%20Kid%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 223748003,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

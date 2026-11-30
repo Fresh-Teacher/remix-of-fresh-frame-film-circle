@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Cruella",
+    "year": 2021,
+    "vj": "VJ Kelvin"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/CRUELLA%20-%20VJ%20Kelvin%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 553318720,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Star Wars: Episode VIII - The Last Jedi",
+    "year": 2017,
+    "vj": "VJ Ulio"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Star%20Wars-%20The%20Last%20Jedi%20by%20Vj%20Ulio%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 624815898
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

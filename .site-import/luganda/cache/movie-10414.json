@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "96 Minutes",
+    "year": 2025,
+    "vj": "VJ Nelly"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/96%20Minutes%20by%20Vj%20Nelly%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 492611988,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "In the Heart of the Sea",
+    "year": 2015,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/In.the.heart.of.the.sea.mobifliks.com.313mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 328606536,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

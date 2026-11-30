@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "The Invasion",
+    "year": 2007,
+    "vj": "VJ Nelly"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/The%20Invasion%20by%20Vj%20Nelly%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 404688454,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

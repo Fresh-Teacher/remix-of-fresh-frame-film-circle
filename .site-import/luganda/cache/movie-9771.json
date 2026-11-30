@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Karate Kid Legends",
+    "year": 2025,
+    "vj": "VJ Junior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Karate%20Kid-%20Legends%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 365400520
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

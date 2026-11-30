@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Mission Impossible 4 - Ghost Protocol",
+    "year": 2011,
+    "vj": "VJ Ice P"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Mission%20Impossible%204%20-%20VJ%20IceP%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 541583158,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

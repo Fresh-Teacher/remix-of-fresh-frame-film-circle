@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "LEGO DC: Shazam - Magic and Monsters",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/LEGO%20DC_%20Shazam%20-%20Magic%20_%20Monsters%20by%20Vj%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 275011494,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

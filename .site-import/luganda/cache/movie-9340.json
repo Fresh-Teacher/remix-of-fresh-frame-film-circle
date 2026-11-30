@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Black Cat 2",
+    "year": 1992,
+    "vj": "VJ Jingo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Black%20Cat%20II%20by%20Vj%20Jingo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 380722849
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}

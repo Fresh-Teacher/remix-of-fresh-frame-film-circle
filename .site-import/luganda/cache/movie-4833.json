@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Underworld",
+    "year": 2003,
+    "vj": "VJ Jnunior"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Underworld.part1.VJ%20Junior.mobifiliks.com.445mb.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 466994004,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

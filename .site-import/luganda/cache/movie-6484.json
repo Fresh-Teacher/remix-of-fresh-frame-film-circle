@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "OSS 117 From Africa with Love",
+    "year": 2021,
+    "vj": "VJ Emmy"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/From%20Africa%20with%20Love%20by%20Vj%20Emmy-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 460710681,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Adventures of Rufus: The Fantastic Pet",
+    "year": 2020,
+    "vj": "VJ Kevo"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Adventures%20of%20Rufus_%20The%20Fantastic%20Pet%20by%20VJ%20Kevo%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 282455917,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Shes Out of My League",
+    "year": 2010,
+    "vj": "VJ Jnuinir"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Shes%20Out%20of%20My%20League%20by%20Vj%20Junior%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": true,
+    "http_status": 206,
+    "mime": "application/octet-stream",
+    "size_bytes": 428773451,
+    "reason": "mp4_signature"
+  },
+  "status": "resolved",
+  "cache_version": 4
+}

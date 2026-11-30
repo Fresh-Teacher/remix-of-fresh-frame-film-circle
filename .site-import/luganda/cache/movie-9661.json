@@ -1,0 +1,17 @@
+{
+  "actual_metadata": {
+    "title": "Four Weddings and a Funeral",
+    "year": 1994,
+    "vj": "VJ Kriss Sweet"
+  },
+  "href": "https://mobifliks.info/downloadmp4.php?file=luganda/Four%20Weddings%20and%20a%20Funeral%20by%20Vj%20Kriss%20Sweet%20-%20Mobifliks.com.mp4",
+  "validation": {
+    "verified": false,
+    "reason": "invalid_head_metadata",
+    "http_status": 200,
+    "mime": "application/octet-stream",
+    "size_bytes": 465778478
+  },
+  "status": "stream_unverified",
+  "cache_version": 3
+}
