@@ -15,7 +15,7 @@ import {
   listVjs,
   type LugandaMovie,
 } from "./luganda-movies";
-import { getCategoryBySlug } from "./categories";
+import { GENRES, getCategoryBySlug } from "./categories";
 import { searchLugandaCatalog } from "./luganda-search";
 import { dedupeAppend } from "./media-browsing";
 import { FEED_PAGE_SIZE } from "./feed-config";
@@ -166,16 +166,20 @@ async function buildHome(): Promise<HomeData> {
   if (cached) return cached;
   const vjs = listVjs();
   const featured = await resolveLugandaBatch(getFeaturedLugandaCatalog(14, seed));
-  const vjRows = await Promise.all(vjs.map(async (vj) => ({
+  const vjRows = await Promise.all(vjs.slice(0, PRIORITY_VJ_SHELVES).map(async (vj) => ({
     title: vj.name, items: await resolveLugandaBatch(getRotatingVjPicks(vj.name, 12, seed)),
   })));
-  const rows = [{ title: "Luganda Translated", items: featured }, ...vjRows].filter((row) => row.items.length);
+  const genreRows = await Promise.all(GENRES.map(async ([name, genreId]) => ({
+    title: `Translated ${name}`,
+    items: await resolveLugandaBatch(getGenreCatalog(genreId, 0, 12).items),
+  })));
+  const rows = [{ title: "Luganda Translated", items: featured }, ...vjRows, ...genreRows].filter((row) => row.items.length);
   const result = { hero: featured.find((movie) => movie.backdrop) ?? null, heroTrailer: null, rows, vjs };
   homeCache.set(String(seed), result);
   return result;
 }
 
-/** Send bounded local shelves first; remaining VJ shelves load on scroll. */
+/** A finite homepage: four featured VJs plus bounded shelves for every local genre. */
 const PRIORITY_VJ_SHELVES = 4;
 function splitHomeRows(data: HomeData) {
   const keep = new Set(["Luganda Translated", ...data.vjs.slice(0, PRIORITY_VJ_SHELVES).map((vj) => vj.name)]);

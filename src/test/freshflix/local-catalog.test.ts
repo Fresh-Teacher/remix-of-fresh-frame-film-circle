@@ -43,6 +43,27 @@ describe("Local-first movie browsing", () => {
     expect(fetcher).toHaveBeenCalledTimes(0);
   });
 
+  it("includes all 19 translated genres with matching bounded local movies on the finite homepage", async () => {
+    const { GENRES, getCategoryBySlug, getCategorySlugByTitle } = await import("@/lib/freshflix/categories");
+    const { getHome, getHomeMore } = await import("@/lib/freshflix/movie-catalog");
+    const first = await getHome();
+    const more = await getHomeMore();
+    expect(more.rows).toHaveLength(19);
+    expect(first.rows.map((row) => row.title)).toEqual([
+      "Luganda Translated", "VJ Junior", "VJ Emmy", "VJ Muba", "VJ Ice P",
+    ]);
+    for (const [name, genreId] of GENRES) {
+      const row = more.rows.find((shelf) => shelf.title === `Translated ${name}`);
+      expect(row).toBeDefined();
+      if (!row) throw new Error(`Missing shelf for ${name}`);
+      expect(row.items.length).toBeGreaterThan(0);
+      expect(row.items.length).toBeLessThanOrEqual(12);
+      expect(row.items.every((movie) => movie.id < 0 && movie.genreIds?.includes(genreId))).toBe(true);
+      const slug = getCategorySlugByTitle(row.title);
+      expect(slug && getCategoryBySlug(slug)?.source).toEqual({ type: "luganda-genre", genreId });
+    }
+  });
+
   it("returns local fuzzy search matches without TMDB", async () => {
     const fetcher = vi.fn();
     vi.stubGlobal("fetch", fetcher);

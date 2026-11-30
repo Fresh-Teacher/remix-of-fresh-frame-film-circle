@@ -1,5 +1,10 @@
 # Migration roadmap
 
+## Finite FreshFlix homepage
+- [x] Remove the homepage infinite grid and scroll-triggered pagination; preserve category-page feeds.
+- [x] Keep four featured VJ shelves and all VJ quick links; add all 19 translated genre shelves.
+- [ ] Verify genre coverage, mobile/desktop swiping, footer access and category navigation.
+
 ## FreshFlix playback startup
 - [x] Exempt FreshFlix from library tap interception while preserving library behavior.
 - [x] Simplify startup boundaries, retain Vidstack, and provide slow-playback recovery.

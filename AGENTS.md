@@ -39,3 +39,4 @@ use the editor.
 - FreshFlix browsing cards use portrait frames with contained poster images and matching skeletons; landscape backdrops remain reserved for featured imagery and playback so poster edges stay visible.
 - FreshFlix playback retains Vidstack inside TanStack routes, mounts lazily only after interaction with one Suspense boundary and a retryable error boundary, and loads eagerly once mounted; this avoids redundant hydration gates without downloading media before a tap.
 - The library early-tap queue must bypass FreshFlix paths and app markers on every click, including client navigation; this prevents library interception from delaying playback controls.
+- FreshFlix home loads a finite set of local horizontal shelves through cached loader queries, with four VJ shelves and bounded translated genre shelves; keep pagination on category pages so the homepage footer remains reachable without adding scroll-triggered feeds.

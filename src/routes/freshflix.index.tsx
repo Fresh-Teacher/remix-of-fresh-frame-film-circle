@@ -1,29 +1,23 @@
 import { freshflixHead, freshflixHomeSchema, FRESHFLIX_TITLE, FRESHFLIX_DESCRIPTION } from "@/lib/freshflix/page-meta";
 import { jsonLd } from "@/lib/freshflix/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useSuspenseQuery } from "@tanstack/react-query";
+import { useEffect, useMemo, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight, Play, Star } from "lucide-react";
 import { Button } from "@/components/freshflix/ui/button";
 import { homeMoreQuery, homeQuery } from "@/lib/freshflix/home-query";
 import { featuredSlides, homeRows, releaseSearch } from "@/lib/freshflix/media-browsing";
 import { LandscapeRow } from "@/components/freshflix/LandscapeCard";
-import { ExploreMoreGrid, VjFilterBar } from "@/components/freshflix/HomeInfiniteGrid";
-import { ensureExploreDepth, validateFeedSearch } from "@/lib/freshflix/feed";
+import { VjFilterBar } from "@/components/freshflix/HomeInfiniteGrid";
 
 export const Route = createFileRoute("/freshflix/")({
   staticData: { sitemap: true },
-  validateSearch: validateFeedSearch,
-  loaderDeps: ({ search }) => ({ page: search.page ?? 1 }),
-  loader: async ({ context, deps }) => {
-    const first = await context.queryClient.ensureQueryData(homeQuery);
-    if (deps.page > 1) {
-      await Promise.all([
-        context.queryClient.ensureQueryData(homeMoreQuery),
-        ensureExploreDepth(context.queryClient, deps.page),
-      ]);
-    }
+  loader: async ({ context }) => {
+    const [first] = await Promise.all([
+      context.queryClient.ensureQueryData(homeQuery),
+      context.queryClient.ensureQueryData(homeMoreQuery),
+    ]);
     return first;
   },
   head: ({ loaderData }) => ({
@@ -62,26 +56,10 @@ export const Route = createFileRoute("/freshflix/")({
 
 function Home() {
   const { data: first } = useSuspenseQuery(homeQuery);
-  const { page: requestedPage } = Route.useSearch();
-  const page = requestedPage ?? 1;
-  const [wantMore, setWantMore] = useState(page > 1);
-  const more = useQuery({ ...homeMoreQuery, enabled: wantMore });
-  useEffect(() => {
-    if (page > 1) setWantMore(true);
-  }, [page]);
-  const sentinel = useRef<HTMLDivElement | null>(null);
-  useEffect(() => {
-    const node = sentinel.current;
-    if (!node || wantMore) return;
-    const observer = new IntersectionObserver((e) => {
-      if (e.some((x) => x.isIntersecting)) setWantMore(true);
-    }, { rootMargin: "400px" });
-    observer.observe(node);
-    return () => observer.disconnect();
-  }, [wantMore]);
+  const { data: more } = useSuspenseQuery(homeMoreQuery);
   const data = useMemo(
-    () => ({ ...first, rows: [...first.rows, ...(more.data?.rows ?? [])] }),
-    [first, more.data],
+    () => ({ ...first, rows: [...first.rows, ...more.rows] }),
+    [first, more],
   );
   const heroes = useMemo(() => {
     const trending = data.rows.find((r) => r.title === "Trending now")?.items ?? [];
@@ -91,10 +69,6 @@ function Home() {
   const rows = useMemo(() => homeRows(data.rows, heroes), [data.rows, heroes]);
   const lugandaRow = rows.find((r) => r.title === "Luganda Translated");
   const otherRows = rows.filter((r) => r.title !== "Luganda Translated");
-  const displayed = useMemo(
-    () => [...heroes, ...rows.flatMap((r) => r.items)],
-    [heroes, rows],
-  );
   return (
     <div className="pb-20 pt-16">
       <FeaturedCarousel heroes={heroes} />
@@ -103,8 +77,6 @@ function Home() {
       {otherRows.map((row) => (
         <LandscapeRow key={row.title} title={row.title} items={row.items} />
       ))}
-      <div ref={sentinel} aria-hidden="true" />
-      {(more.data || more.isError) && <ExploreMoreGrid displayed={displayed} />}
     </div>
   );
 }
