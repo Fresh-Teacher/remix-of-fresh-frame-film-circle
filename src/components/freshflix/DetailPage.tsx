@@ -1,5 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from "react";
-import { ClientOnly } from "@tanstack/react-router";
+import { Component, lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { AlertTriangle, ExternalLink, Film, Mail, MessageCircle, Phone, Play, RotateCcw, Star } from "lucide-react";
 import type { MediaDetail } from "@/lib/freshflix/tmdb.functions";
 import { Button } from "@/components/freshflix/ui/button";
@@ -15,9 +14,21 @@ import { VideoLoader } from "./VideoLoader";
 
 // Start fetching the player as soon as the page shows, so Play never waits on the download.
 let playerChunk: Promise<typeof import("./MoviePlayer")> | null = null;
-export const preloadMoviePlayer = () => (playerChunk ??= import("./MoviePlayer"));
-const MoviePlayer = lazy(preloadMoviePlayer);
+export const preloadMoviePlayer = () => (playerChunk ??= import("./MoviePlayer").catch((error: unknown) => {
+  playerChunk = null;
+  throw error;
+}));
+const warmMoviePlayer = () => { void preloadMoviePlayer().catch(() => {}); };
+let MoviePlayer = lazy(preloadMoviePlayer);
 const playerFallback = <VideoLoader />;
+
+// The player is mounted only after a hydrated interaction; a second client gate is unnecessary.
+class PlayerBoundary extends Component<{ children: ReactNode; onError: () => void }, { failed: boolean }> {
+  override state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  override componentDidCatch() { this.props.onError(); }
+  override render() { return this.state.failed ? null : this.props.children; }
+}
 
 type VjSelection = { selectedVj?: string; onVjChange?: (vj: string) => void };
 export function DetailPage({ d, rows, selectedVj, onVjChange }: { d: MediaDetail; rows: MediaRow[] } & VjSelection) {
@@ -102,23 +113,43 @@ function Player({ d, selectedVj, onVjChange }: { d: MediaDetail } & VjSelection)
   const [mode, setMode] = useState<"idle" | "trailer" | "movie">("idle");
   const [streamIndex, setStreamIndex] = useState(selectedIndex >= 0 ? selectedIndex : 0);
   const [failed, setFailed] = useState(false);
-  const [slowTrailer, setSlowTrailer] = useState(false);
+  const [slowLoading, setSlowLoading] = useState(false);
+  const startupTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const updateSlowLoading = (slow: boolean) => {
+    if (!slow && startupTimer.current !== null) {
+      clearTimeout(startupTimer.current);
+      startupTimer.current = null;
+    }
+    setSlowLoading(slow);
+  };
+  const [attempt, setAttempt] = useState(0);
   const selectMode = (next: "movie" | "trailer") => {
+    if (failed && playerChunk === null) MoviePlayer = lazy(preloadMoviePlayer);
     setFailed(false);
-    setSlowTrailer(false);
+    setSlowLoading(false);
+    setAttempt((value) => value + 1);
     setMode(next);
   };
   const { src: img, loaded, imgRef, onLoad, onError } = useMovieImage(d, true);
-  useEffect(() => { void preloadMoviePlayer(); }, []);
+  useEffect(warmMoviePlayer, []);
   useEffect(() => {
     if (selectedIndex < 0) return;
     setStreamIndex(selectedIndex);
     setFailed(false);
-    setSlowTrailer(false);
+    setSlowLoading(false);
   }, [selectedIndex]);
   const activeStream = streams[streamIndex] ?? streams[0] ?? null;
   const showMovie = mode === "movie" && Boolean(activeStream) && !failed;
   const showTrailer = mode === "trailer" && Boolean(d.trailerKey) && !failed;
+  // Recovery remains available even if the player chunk itself stalls.
+  useEffect(() => {
+    if (!showMovie && !showTrailer) return;
+    startupTimer.current = setTimeout(() => setSlowLoading(true), 5000);
+    return () => {
+      if (startupTimer.current !== null) clearTimeout(startupTimer.current);
+      startupTimer.current = null;
+    };
+  }, [attempt, showMovie, showTrailer]);
   const request = movieRequestLinks(d.title, d.year);
   return (
     <div>
@@ -138,17 +169,17 @@ function Player({ d, selectedVj, onVjChange }: { d: MediaDetail } & VjSelection)
           />
         )}
         {showMovie && activeStream ? (
-          <ClientOnly fallback={playerFallback}>
+          <PlayerBoundary key={attempt} onError={() => setFailed(true)}>
             <Suspense fallback={playerFallback}>
-              <MoviePlayer key={activeStream.href} src={activeStream.href} title={`${d.title} (${activeStream.vj})`} onError={() => setFailed(true)} />
+              <MoviePlayer key={activeStream.href} src={activeStream.href} title={`${d.title} (${activeStream.vj})`} onError={() => setFailed(true)} onSlowLoadingChange={updateSlowLoading} />
             </Suspense>
-          </ClientOnly>
+          </PlayerBoundary>
         ) : showTrailer ? (
-          <ClientOnly fallback={playerFallback}>
+          <PlayerBoundary key={attempt} onError={() => setFailed(true)}>
             <Suspense fallback={playerFallback}>
-              <MoviePlayer key={`trailer-${d.trailerKey}`} src={`https://www.youtube.com/watch?v=${d.trailerKey}`} title={`${d.title} trailer`} youtube onError={() => setFailed(true)} onSlowLoadingChange={setSlowTrailer} />
+              <MoviePlayer key={`trailer-${d.trailerKey}`} src={`https://www.youtube.com/watch?v=${d.trailerKey}`} title={`${d.title} trailer`} youtube onError={() => setFailed(true)} onSlowLoadingChange={updateSlowLoading} />
             </Suspense>
-          </ClientOnly>
+          </PlayerBoundary>
         ) : (
           <>
             <div className="absolute inset-0 flex flex-col items-center justify-end gap-3 bg-gradient-to-t from-background/90 via-background/25 to-transparent p-4 text-center">
@@ -158,11 +189,11 @@ function Player({ d, selectedVj, onVjChange }: { d: MediaDetail } & VjSelection)
                 </span>
               )}
               <div className="flex flex-wrap justify-center gap-3">
-                <Button className="min-h-11" onPointerDown={() => void preloadMoviePlayer()} onClick={() => selectMode("movie")}>
+                <Button className="min-h-11" onFocus={warmMoviePlayer} onPointerDown={warmMoviePlayer} onClick={() => selectMode("movie")}>
                   <Play className="fill-current" />
                   Play Movie
                 </Button>
-                <Button className="min-h-11" variant="secondary" onPointerDown={() => void preloadMoviePlayer()} onClick={() => selectMode("trailer")}>
+                <Button className="min-h-11" variant="secondary" onFocus={warmMoviePlayer} onPointerDown={warmMoviePlayer} onClick={() => selectMode("trailer")}>
                   <Film />
                   Watch Trailer
                 </Button>
@@ -171,15 +202,23 @@ function Player({ d, selectedVj, onVjChange }: { d: MediaDetail } & VjSelection)
           </>
         )}
       </div>
-      {showTrailer && slowTrailer && d.trailerKey && (
+      {(showMovie || showTrailer) && slowLoading && (
         <div className="mt-3 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 px-4 text-center text-sm text-muted-foreground">
-          <p>Taking longer than usual?</p>
+          <p role="status">Taking longer than usual?</p>
+          <Button variant="secondary" size="sm" className="min-h-11" onClick={() => selectMode(showMovie ? "movie" : "trailer")}>
+            <RotateCcw />Retry Playback
+          </Button>
+          <Button variant="secondary" size="sm" className="min-h-11" onClick={() => { setMode("idle"); setSlowLoading(false); }}>
+            Cancel
+          </Button>
+          {showTrailer && d.trailerKey && (
           <Button asChild variant="link" className="min-h-11 whitespace-normal">
             <a href={`https://www.youtube.com/watch?v=${encodeURIComponent(d.trailerKey)}`} target="_blank" rel="noopener noreferrer">
               <ExternalLink />
               Open directly on YouTube
             </a>
           </Button>
+          )}
         </div>
       )}
       {mode !== "idle" && !showMovie && !showTrailer && (

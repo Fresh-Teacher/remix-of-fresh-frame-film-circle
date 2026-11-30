@@ -39,7 +39,7 @@ export default function MoviePlayer({ src, title, youtube = false, onError, onSl
     setLoading(true);
   }, [src, youtube]);
   useEffect(() => {
-    if (youtube && loading && !failed.current) {
+    if (loading && !failed.current) {
       readinessTimer.current = setTimeout(() => slowLoadingCallback.current?.(true), 5000);
     }
     return () => {
@@ -57,12 +57,13 @@ export default function MoviePlayer({ src, title, youtube = false, onError, onSl
       autoPlay
       playsInline
       controls={false}
-      load="visible"
+      load="eager"
       preload="metadata"
       posterLoad="custom"
       onPlaying={() => { clearReadinessTimer(); setStarted(true); setLoading(false); }}
       onWaiting={() => setLoading(true)}
-      onCanPlay={() => { clearReadinessTimer(); if (youtube) setStarted(true); setLoading(false); }}
+      onCanPlay={() => { clearReadinessTimer(); setLoading(false); }}
+      onAutoPlayFail={() => setLoading(false)}
       onPause={() => setLoading(false)}
       onEnded={() => setLoading(false)}
       onContextMenu={(event) => event.preventDefault()}

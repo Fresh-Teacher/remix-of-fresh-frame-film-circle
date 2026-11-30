@@ -1,5 +1,11 @@
 # Migration roadmap
 
+## FreshFlix playback startup
+- [x] Exempt FreshFlix from library tap interception while preserving library behavior.
+- [x] Simplify startup boundaries, retain Vidstack, and provide slow-playback recovery.
+- [x] Verify real playback on mobile/desktop and 64 focused playback/hydration regression tests.
+- [ ] Apply fast-start/HLS media optimization; blocked because the movies use third-party hosting that the user does not control.
+
 ## Local-first FreshFlix browsing
 - [x] Render home, VJ, translated catalog, search matches and exploration cards from local JSON.
 - [x] Resolve missing movie details on opening, retaining local playback when TMDB is unavailable.

@@ -61,9 +61,9 @@ describe("Vidstack playback configuration", () => {
     expect(onError).toHaveBeenCalledTimes(event === "onError" ? 1 : 0);
   });
 
-  it("loads only when visible and requests metadata rather than automatic buffering", () => {
+  it("loads immediately once mounted after a tap and requests metadata", () => {
     render(<MoviePlayer src="https://example.com/movie.mp4" title="Movie" onError={vi.fn()} />);
-    expect(captured.player['load']).toBe("visible");
+    expect(captured.player['load']).toBe("eager");
     expect(captured.player['preload']).toBe("metadata");
   });
   it("disables native and download controls and suppresses the context menu", () => {
@@ -138,14 +138,16 @@ describe("Vidstack playback configuration", () => {
     expect(onSlowLoadingChange).not.toHaveBeenCalledWith(true);
   });
 
-  it("does not apply delayed YouTube help to MP4 movies", () => {
+  it("also offers delayed recovery for slow MP4 movies without failing them", () => {
     vi.useFakeTimers();
     const onError = vi.fn();
     const onSlowLoadingChange = vi.fn();
     render(<MoviePlayer src="https://example.com/movie.mp4" title="Movie" onError={onError} onSlowLoadingChange={onSlowLoadingChange} />);
     act(() => vi.advanceTimersByTime(10000));
     expect(onError).not.toHaveBeenCalled();
-    expect(onSlowLoadingChange).not.toHaveBeenCalledWith(true);
+    expect(onSlowLoadingChange).toHaveBeenLastCalledWith(true);
+    playerEvent("onPlaying");
+    expect(onSlowLoadingChange).toHaveBeenLastCalledWith(false);
   });
 
   it("cancels delayed YouTube help on unmount", () => {
@@ -179,7 +181,7 @@ describe("Vidstack playback configuration", () => {
     act(() => vi.advanceTimersByTime(5000));
     expect(onSlowLoadingChange).toHaveBeenLastCalledWith(true);
     rerender(<MoviePlayer src="https://example.com/movie.mp4" title="Movie" onError={onError} onSlowLoadingChange={onSlowLoadingChange} />);
-    act(() => vi.advanceTimersByTime(10000));
+    act(() => vi.advanceTimersByTime(4999));
     expect(onSlowLoadingChange).toHaveBeenLastCalledWith(false);
     expect(onError).not.toHaveBeenCalled();
   });
@@ -197,5 +199,17 @@ describe("Vidstack playback configuration", () => {
     render(<MoviePlayer src="https://example.com/movie.mp4" title="Movie" onError={vi.fn()} />);
     expect(captured.player['posterLoad']).toBe("custom");
     expect(captured.player['poster']).toBeUndefined();
+  });
+
+  it("clears the startup loader when autoplay is blocked so the controls remain usable", () => {
+    vi.useFakeTimers();
+    const onError = vi.fn();
+    const onSlowLoadingChange = vi.fn();
+    render(<MoviePlayer src="https://example.com/movie.mp4" title="Movie" onError={onError} onSlowLoadingChange={onSlowLoadingChange} />);
+    playerEvent("onAutoPlayFail");
+    act(() => vi.advanceTimersByTime(10000));
+    expect(onSlowLoadingChange).not.toHaveBeenCalledWith(true);
+    expect(onError).not.toHaveBeenCalled();
+    expect(screen.queryByRole("status")).not.toBeInTheDocument();
   });
 });

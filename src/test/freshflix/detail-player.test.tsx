@@ -116,6 +116,21 @@ describe("Unavailable playback", () => {
 });
 
 describe("Luganda movie playback", () => {
+  it("can cancel and retry a slow movie without losing the selected stream", async () => {
+    render(<DetailPage d={detail({ title: "Dr. Dolittle 2", year: "2001" })} rows={[]} />);
+    await userEvent.click(screen.getByRole("button", { name: /play movie/i }));
+    const video = await screen.findByTitle("Dr. Dolittle 2 (VJ Emmy)");
+    fireEvent.waiting(video);
+    await userEvent.click(screen.getByRole("button", { name: "Retry Playback" }));
+    const retried = await screen.findByTitle("Dr. Dolittle 2 (VJ Emmy)");
+    expect(retried).not.toBe(video);
+    expect(retried).toHaveAttribute("src", findLugandaStreams("Dr. Dolittle 2", "2001")[0]?.href);
+    fireEvent.waiting(retried);
+    await userEvent.click(screen.getByRole("button", { name: "Cancel" }));
+    expect(screen.queryByTitle("Dr. Dolittle 2 (VJ Emmy)")).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /play movie/i }));
+    expect(await screen.findByTitle("Dr. Dolittle 2 (VJ Emmy)")).toHaveAttribute("src", findLugandaStreams("Dr. Dolittle 2", "2001")[0]?.href);
+  });
   it("retains the already loaded cover when playback starts and is retried", async () => {
     render(<DetailPage d={detail({ title: "Dr. Dolittle 2", year: "2001", backdrop: "https://example.com/cover.jpg" })} rows={[]} />);
     const cover = screen.getByAltText("Dr. Dolittle 2");

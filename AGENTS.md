@@ -37,3 +37,5 @@ use the editor.
 - Only explicit metadata-dependent categories and opened movie details request TMDB; local detail enrichment preserves local title/year/identity and falls back to the local playable release when metadata is unavailable.
 - Transfer the per-request Query cache with the router's dehydrate/hydrate hooks so SSR movie cards stay visible during hydration without repeating initial reads.
 - FreshFlix browsing cards use portrait frames with contained poster images and matching skeletons; landscape backdrops remain reserved for featured imagery and playback so poster edges stay visible.
+- FreshFlix playback retains Vidstack inside TanStack routes, mounts lazily only after interaction with one Suspense boundary and a retryable error boundary, and loads eagerly once mounted; this avoids redundant hydration gates without downloading media before a tap.
+- The library early-tap queue must bypass FreshFlix paths and app markers on every click, including client navigation; this prevents library interception from delaying playback controls.
